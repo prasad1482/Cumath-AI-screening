@@ -2,7 +2,7 @@
 
 > An AI-powered voice interview platform for screening Cuemath tutor candidates. Built for the Cuemath Build Challenge 2026.
 
-**Live Demo:** [your-vercel-url.vercel.app](https://your-vercel-url.vercel.app)
+**Live Demo:** https://cumath-ai-screening.vercel.app/
 
 ---
 
@@ -120,7 +120,7 @@ git push origin main
 
 ### 2. Deploy on Vercel
 
-1. Go to [vercel.com](https://vercel.com) → **Add New Project**
+1. Go to https://cumath-ai-screening.vercel.app/
 2. Import your GitHub repo
 3. Set **Root Directory** to `app`
 4. Add all environment variables (same as `.env.local` but with your production Vercel URL for `NEXT_PUBLIC_APP_URL`)
@@ -157,4 +157,4 @@ After deploying, go to `/admin` on your live URL and sign in with the credential
 
 ---
 
-*Built by [Your Name] · Cuemath Build Challenge 2026*
+*Built by Prasad · Cuemath Build Challenge 2026*
