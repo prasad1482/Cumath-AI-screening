@@ -9,6 +9,16 @@ export async function POST(request: NextRequest) {
       return NextResponse.json({ valid: false, error: 'Code is required' }, { status: 400 });
     }
 
+    // ── Demo bypass for evaluators ──────────────────────────────────────────
+    if (code.trim().toUpperCase() === 'DEMO-CUEMATH') {
+      return NextResponse.json({
+        valid: true,
+        candidateName: 'Demo Candidate',
+        candidateEmail: 'demo@cuemath.com',
+      });
+    }
+    // ────────────────────────────────────────────────────────────────────────
+
     const sb = getSupabaseAdmin();
     const { data: passkey, error } = await sb
       .from('passkeys')
