@@ -128,7 +128,7 @@ export default function CandidateForm() {
                     placeholder="ARIA-XXXXXX"
                     value={code}
                     onChange={(e) => { setCode(e.target.value.toUpperCase()); setCodeError(''); setCodeValid(false); }}
-                    maxLength={11}
+                    maxLength={12}
                     autoFocus
                   />
                   {codeValid && (
